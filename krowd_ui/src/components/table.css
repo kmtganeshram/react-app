@@ -1,0 +1,94 @@
+table {
+  width: 98%;
+  border-collapse: collapse;
+  background-color:  #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  /* border: #2c2c2c 0.25px solid; */
+  margin: 10px 5px 10px 5px;
+  box-shadow: 0 0 1rem #00000050;
+}
+
+
+thead {
+  background-color:  #092246;
+  color: #ffffff;
+}
+
+th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+/* Body */
+td {
+  padding: 8px 12px;
+  font-size: 14px;
+  color: #000;
+}
+
+.Designation {
+  display: inline-block;
+  padding: 6px 30px;
+  border-radius: 8px;
+  background-color: #d1e4ff;
+  font-weight: 500;
+}
+
+.Department {
+  display: inline-block;
+  padding: 6px 40px;
+  border-radius: 18px;
+  background-color: #d1e4ff;
+  font-weight: 500;
+}
+.Active {
+  display: inline-block;
+  padding: 6px 20px;
+  border-radius: 18px;
+  background-color: #c1f0cb;
+  color: #00771c;
+  font-weight: 600;
+  width: min-content;
+}
+
+.user-box {
+  border: 1px solid #dcdcdc;
+  border-radius: 5px;
+  padding: 8px 12px;
+  background-color: #f3f3f3;
+  /* width: fit-content; */
+}
+
+.user-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #222;
+}
+
+.user-email {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.actions{
+    background-color: #d1e4ff !important;
+    color: #092246;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 12px;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    margin-bottom:19px;
+    margin-top: 20px;
+
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
